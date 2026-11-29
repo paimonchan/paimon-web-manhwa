@@ -1,0 +1,4283 @@
+{
+  "generatedAt": "2026-11-30",
+  "series": [
+    {
+      "slug": "shadow-of-the-ninth-gate",
+      "title": "Shadow of the Ninth Gate",
+      "altTitles": [
+        "아홉 번째 문의 그림자"
+      ],
+      "author": "Ha Jun-woo",
+      "artist": "Studio Baekho",
+      "type": "Manhwa",
+      "status": "Ongoing",
+      "year": 2024,
+      "rating": 4.8,
+      "votes": 15089,
+      "views": 1047312,
+      "bookmarks": 12126,
+      "hue": 268,
+      "featured": true,
+      "tags": [
+        "Action",
+        "Fantasy",
+        "Regression",
+        "Overpowered MC",
+        "Murim"
+      ],
+      "synopsis": "Kang Sion dies on the eighth floor of the Gate and wakes up nine years earlier with the memory of every floor he never cleared. The Association calls him a lucky survivor. The Gates call him something else — a key that was never supposed to turn twice. He has one advantage nobody else has: he already knows how this ends. He just has to survive the part where he loses.",
+      "cover": "/covers/shadow-of-the-ninth-gate.svg",
+      "banner": "/banners/shadow-of-the-ninth-gate.svg",
+      "updatedAt": "2026-11-30",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "The Eighth Floor",
+          "releasedAt": "2026-06-18",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Nine Years Earlier",
+          "releasedAt": "2026-06-23",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p01.svg",
+            "/strip/p08.svg"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Registration Day",
+          "releasedAt": "2026-08-29",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p02.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "A Debt Repaid",
+          "releasedAt": "2026-08-02",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Second Awakening",
+          "releasedAt": "2026-08-06",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "The Eighth Floor",
+          "releasedAt": "2026-08-10",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Nine Years Earlier",
+          "releasedAt": "2026-09-10",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Registration Day",
+          "releasedAt": "2026-08-18",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "A Debt Repaid",
+          "releasedAt": "2026-07-28",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Second Awakening",
+          "releasedAt": "2026-08-02",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg"
+          ]
+        },
+        {
+          "number": 11,
+          "title": "The Eighth Floor",
+          "releasedAt": "2026-08-30",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Nine Years Earlier",
+          "releasedAt": "2026-09-25",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Registration Day",
+          "releasedAt": "2026-09-07",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 14,
+          "title": "A Debt Repaid",
+          "releasedAt": "2026-08-02",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Second Awakening",
+          "releasedAt": "2026-08-27",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 16,
+          "title": "The Eighth Floor",
+          "releasedAt": "2026-08-14",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 17,
+          "title": "Nine Years Earlier",
+          "releasedAt": "2026-08-20",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p02.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 18,
+          "title": "Registration Day",
+          "releasedAt": "2026-09-27",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 19,
+          "title": "A Debt Repaid",
+          "releasedAt": "2026-09-01",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 20,
+          "title": "Second Awakening",
+          "releasedAt": "2026-10-05",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p02.svg"
+          ]
+        },
+        {
+          "number": 21,
+          "title": "The Eighth Floor",
+          "releasedAt": "2026-10-09",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 22,
+          "title": "Nine Years Earlier",
+          "releasedAt": "2026-10-01",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 23,
+          "title": "Registration Day",
+          "releasedAt": "2026-09-25",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 24,
+          "title": "A Debt Repaid",
+          "releasedAt": "2026-10-11",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg"
+          ]
+        },
+        {
+          "number": 25,
+          "title": "Second Awakening",
+          "releasedAt": "2026-10-07",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 26,
+          "title": "The Eighth Floor",
+          "releasedAt": "2026-10-13",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 27,
+          "title": "Nine Years Earlier",
+          "releasedAt": "2026-11-02",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg"
+          ]
+        },
+        {
+          "number": 28,
+          "title": "Registration Day",
+          "releasedAt": "2026-10-25",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 29,
+          "title": "A Debt Repaid",
+          "releasedAt": "2026-10-31",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg"
+          ]
+        },
+        {
+          "number": 30,
+          "title": "Second Awakening",
+          "releasedAt": "2026-11-10",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 31,
+          "title": "The Eighth Floor",
+          "releasedAt": "2026-11-15",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 32,
+          "title": "Nine Years Earlier",
+          "releasedAt": "2026-11-18",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 33,
+          "title": "Registration Day",
+          "releasedAt": "2026-11-26",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 34,
+          "title": "A Debt Repaid",
+          "releasedAt": "2026-11-30",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p10.svg",
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "the-cartographers-daughter",
+      "title": "The Cartographer's Daughter",
+      "altTitles": [
+        "지도 제작자의 딸"
+      ],
+      "author": "Seo Mirae",
+      "artist": "Seo Mirae",
+      "type": "Manhwa",
+      "status": "Ongoing",
+      "year": 2023,
+      "rating": 4.6,
+      "votes": 9278,
+      "views": 4614525,
+      "bookmarks": 78544,
+      "hue": 196,
+      "featured": true,
+      "tags": [
+        "Adventure",
+        "Drama",
+        "Historical",
+        "Female Lead",
+        "Mystery"
+      ],
+      "synopsis": "Every map her father drew is wrong, and the blanks he left are the only places still honest. When the Empire orders a new survey, his daughter takes the commission under his name and walks into the margins — where the cartographers who came before her stopped sending letters home.",
+      "cover": "/covers/the-cartographers-daughter.svg",
+      "banner": "/banners/the-cartographers-daughter.svg",
+      "updatedAt": "2026-11-30",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Ink and Salt",
+          "releasedAt": "2026-06-27",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "The Blank Quarter",
+          "releasedAt": "2026-09-16",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "A Survey Under His Name",
+          "releasedAt": "2026-07-09",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Margin Notes",
+          "releasedAt": "2026-07-15",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Ink and Salt",
+          "releasedAt": "2026-08-12",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg",
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "The Blank Quarter",
+          "releasedAt": "2026-08-17",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "A Survey Under His Name",
+          "releasedAt": "2026-08-22",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Margin Notes",
+          "releasedAt": "2026-08-27",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Ink and Salt",
+          "releasedAt": "2026-09-19",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 10,
+          "title": "The Blank Quarter",
+          "releasedAt": "2026-08-20",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p03.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 11,
+          "title": "A Survey Under His Name",
+          "releasedAt": "2026-09-27",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Margin Notes",
+          "releasedAt": "2026-10-01",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Ink and Salt",
+          "releasedAt": "2026-09-07",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 14,
+          "title": "The Blank Quarter",
+          "releasedAt": "2026-09-13",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p10.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 15,
+          "title": "A Survey Under His Name",
+          "releasedAt": "2026-09-19",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Margin Notes",
+          "releasedAt": "2026-10-06",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 17,
+          "title": "Ink and Salt",
+          "releasedAt": "2026-10-11",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 18,
+          "title": "The Blank Quarter",
+          "releasedAt": "2026-10-25",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 19,
+          "title": "A Survey Under His Name",
+          "releasedAt": "2026-10-21",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 20,
+          "title": "Margin Notes",
+          "releasedAt": "2026-11-02",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 21,
+          "title": "Ink and Salt",
+          "releasedAt": "2026-11-06",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 22,
+          "title": "The Blank Quarter",
+          "releasedAt": "2026-10-31",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 23,
+          "title": "A Survey Under His Name",
+          "releasedAt": "2026-11-18",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 24,
+          "title": "Margin Notes",
+          "releasedAt": "2026-11-15",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 25,
+          "title": "Ink and Salt",
+          "releasedAt": "2026-11-22",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg",
+            "/strip/p12.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg"
+          ]
+        },
+        {
+          "number": 26,
+          "title": "The Blank Quarter",
+          "releasedAt": "2026-11-25",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 27,
+          "title": "A Survey Under His Name",
+          "releasedAt": "2026-11-30",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "iron-lotus-academy",
+      "title": "Iron Lotus Academy",
+      "altTitles": [
+        "철련학원"
+      ],
+      "author": "Baek Do-yun",
+      "artist": "Hwin",
+      "type": "Manhwa",
+      "status": "Ongoing",
+      "year": 2025,
+      "rating": 4.4,
+      "votes": 3973,
+      "views": 3753454,
+      "bookmarks": 123869,
+      "hue": 12,
+      "featured": true,
+      "tags": [
+        "Action",
+        "Academy",
+        "Fantasy",
+        "Rivalry",
+        "Tournament"
+      ],
+      "synopsis": "The Academy admits twelve students a year and graduates six. Yun Gaeul arrives ranked last, carrying a sword nobody forged and a name her family spent two generations erasing. The first tournament is in four months. She has that long to decide which half of her class deserves to graduate.",
+      "cover": "/covers/iron-lotus-academy.svg",
+      "banner": "/banners/iron-lotus-academy.svg",
+      "updatedAt": "2026-11-30",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Admission Rank 12",
+          "releasedAt": "2026-06-23",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "The Unforged Blade",
+          "releasedAt": "2026-08-05",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Sparring Rules",
+          "releasedAt": "2026-08-08",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p02.svg"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "First Elimination",
+          "releasedAt": "2026-07-05",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Admission Rank 12",
+          "releasedAt": "2026-06-03",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "The Unforged Blade",
+          "releasedAt": "2026-08-17",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Sparring Rules",
+          "releasedAt": "2026-05-10",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "First Elimination",
+          "releasedAt": "2026-06-18",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Admission Rank 12",
+          "releasedAt": "2026-06-23",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 10,
+          "title": "The Unforged Blade",
+          "releasedAt": "2026-06-28",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Sparring Rules",
+          "releasedAt": "2026-09-01",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 12,
+          "title": "First Elimination",
+          "releasedAt": "2026-08-06",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p03.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Admission Rank 12",
+          "releasedAt": "2026-06-15",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 14,
+          "title": "The Unforged Blade",
+          "releasedAt": "2026-06-21",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Sparring Rules",
+          "releasedAt": "2026-07-23",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 16,
+          "title": "First Elimination",
+          "releasedAt": "2026-08-22",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg"
+          ]
+        },
+        {
+          "number": 17,
+          "title": "Admission Rank 12",
+          "releasedAt": "2026-07-09",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 18,
+          "title": "The Unforged Blade",
+          "releasedAt": "2026-08-07",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg"
+          ]
+        },
+        {
+          "number": 19,
+          "title": "Sparring Rules",
+          "releasedAt": "2026-09-03",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 20,
+          "title": "First Elimination",
+          "releasedAt": "2026-07-27",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 21,
+          "title": "Admission Rank 12",
+          "releasedAt": "2026-08-22",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 22,
+          "title": "The Unforged Blade",
+          "releasedAt": "2026-10-04",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 23,
+          "title": "Sparring Rules",
+          "releasedAt": "2026-09-19",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 24,
+          "title": "First Elimination",
+          "releasedAt": "2026-09-06",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 25,
+          "title": "Admission Rank 12",
+          "releasedAt": "2026-08-26",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 26,
+          "title": "The Unforged Blade",
+          "releasedAt": "2026-09-01",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 27,
+          "title": "Sparring Rules",
+          "releasedAt": "2026-10-05",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 28,
+          "title": "First Elimination",
+          "releasedAt": "2026-10-09",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 29,
+          "title": "Admission Rank 12",
+          "releasedAt": "2026-09-19",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 30,
+          "title": "The Unforged Blade",
+          "releasedAt": "2026-09-25",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 31,
+          "title": "Sparring Rules",
+          "releasedAt": "2026-10-21",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 32,
+          "title": "First Elimination",
+          "releasedAt": "2026-10-25",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 33,
+          "title": "Admission Rank 12",
+          "releasedAt": "2026-10-29",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 34,
+          "title": "The Unforged Blade",
+          "releasedAt": "2026-11-09",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 35,
+          "title": "Sparring Rules",
+          "releasedAt": "2026-10-25",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 36,
+          "title": "First Elimination",
+          "releasedAt": "2026-10-31",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 37,
+          "title": "Admission Rank 12",
+          "releasedAt": "2026-11-10",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 38,
+          "title": "The Unforged Blade",
+          "releasedAt": "2026-11-21",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg"
+          ]
+        },
+        {
+          "number": 39,
+          "title": "Sparring Rules",
+          "releasedAt": "2026-11-22",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg"
+          ]
+        },
+        {
+          "number": 40,
+          "title": "First Elimination",
+          "releasedAt": "2026-11-27",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 41,
+          "title": "Admission Rank 12",
+          "releasedAt": "2026-11-30",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "moonlit-bureaucrat",
+      "title": "Moonlit Bureaucrat",
+      "altTitles": [
+        "월광의 관리"
+      ],
+      "author": "Nam Hyeon",
+      "artist": "Grimwa",
+      "type": "Manhwa",
+      "status": "Ongoing",
+      "year": 2024,
+      "rating": 4.7,
+      "votes": 20200,
+      "views": 4226008,
+      "bookmarks": 31491,
+      "hue": 222,
+      "featured": true,
+      "tags": [
+        "Office",
+        "Slice of Life",
+        "Supernatural",
+        "Comedy",
+        "Isekai"
+      ],
+      "synopsis": "Dying of overwork in Seoul and reincarnating into the Celestial Bureau should have been an upgrade. It is not. The paperwork is the same, the deadline is the broken moonlight dial, and the gods are exactly like the managers he left behind — except the gods can end a mortal bloodline with a stamp. Hari has one advantage: he was a public servant first.",
+      "cover": "/covers/moonlit-bureaucrat.svg",
+      "banner": "/banners/moonlit-bureaucrat.svg",
+      "updatedAt": "2026-11-30",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Form 7-B: Reincarnation",
+          "releasedAt": "2026-07-27",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "The Broken Moon Dial",
+          "releasedAt": "2026-09-11",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Stamp of Consequence",
+          "releasedAt": "2026-08-08",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Overtime",
+          "releasedAt": "2026-09-19",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Form 7-B: Reincarnation",
+          "releasedAt": "2026-10-10",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "The Broken Moon Dial",
+          "releasedAt": "2026-08-26",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Stamp of Consequence",
+          "releasedAt": "2026-10-16",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Overtime",
+          "releasedAt": "2026-10-19",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Form 7-B: Reincarnation",
+          "releasedAt": "2026-10-09",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 10,
+          "title": "The Broken Moon Dial",
+          "releasedAt": "2026-10-01",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Stamp of Consequence",
+          "releasedAt": "2026-10-28",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Overtime",
+          "releasedAt": "2026-10-31",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg",
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Form 7-B: Reincarnation",
+          "releasedAt": "2026-10-25",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 14,
+          "title": "The Broken Moon Dial",
+          "releasedAt": "2026-11-06",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Stamp of Consequence",
+          "releasedAt": "2026-11-09",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Overtime",
+          "releasedAt": "2026-11-12",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 17,
+          "title": "Form 7-B: Reincarnation",
+          "releasedAt": "2026-10-31",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 18,
+          "title": "The Broken Moon Dial",
+          "releasedAt": "2026-11-06",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg"
+          ]
+        },
+        {
+          "number": 19,
+          "title": "Stamp of Consequence",
+          "releasedAt": "2026-11-12",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 20,
+          "title": "Overtime",
+          "releasedAt": "2026-11-22",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 21,
+          "title": "Form 7-B: Reincarnation",
+          "releasedAt": "2026-11-25",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 22,
+          "title": "The Broken Moon Dial",
+          "releasedAt": "2026-11-30",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "reborn-as-the-dungeons-hr-manager",
+      "title": "Reborn as the Dungeon's HR Manager",
+      "altTitles": [
+        "던전 인사팀장으로 환생했습니다"
+      ],
+      "author": "Ji Sohee",
+      "artist": "Mokdan",
+      "type": "Manhwa",
+      "status": "Ongoing",
+      "year": 2025,
+      "rating": 4.3,
+      "votes": 2061,
+      "views": 4023575,
+      "bookmarks": 16273,
+      "hue": 288,
+      "featured": false,
+      "tags": [
+        "Comedy",
+        "Fantasy",
+        "Isekai",
+        "Office",
+        "Overpowered MC"
+      ],
+      "synopsis": "The 98th floor boss quit, the kobold division is three weeks from a strike, and the salary budget is written in souls. Somebody has to run onboarding, and the System has decided it is the one human resources manager who died holding a resignation letter.",
+      "cover": "/covers/reborn-as-the-dungeons-hr-manager.svg",
+      "banner": "/banners/reborn-as-the-dungeons-hr-manager.svg",
+      "updatedAt": "2026-11-30",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Notice of Resignation",
+          "releasedAt": "2026-09-06",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Floor 98, Vacancy",
+          "releasedAt": "2026-08-26",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Kobold Union",
+          "releasedAt": "2026-09-16",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p10.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Performance Review",
+          "releasedAt": "2026-10-19",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Notice of Resignation",
+          "releasedAt": "2026-10-09",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Floor 98, Vacancy",
+          "releasedAt": "2026-10-13",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Kobold Union",
+          "releasedAt": "2026-09-25",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Performance Review",
+          "releasedAt": "2026-10-01",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Notice of Resignation",
+          "releasedAt": "2026-10-25",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Floor 98, Vacancy",
+          "releasedAt": "2026-10-21",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Kobold Union",
+          "releasedAt": "2026-11-09",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Performance Review",
+          "releasedAt": "2026-10-31",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Notice of Resignation",
+          "releasedAt": "2026-11-05",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 14,
+          "title": "Floor 98, Vacancy",
+          "releasedAt": "2026-11-06",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Kobold Union",
+          "releasedAt": "2026-11-15",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Performance Review",
+          "releasedAt": "2026-11-22",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 17,
+          "title": "Notice of Resignation",
+          "releasedAt": "2026-11-26",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 18,
+          "title": "Floor 98, Vacancy",
+          "releasedAt": "2026-11-30",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "seventeen-seasons-of-you",
+      "title": "Seventeen Seasons of You",
+      "altTitles": [
+        "너의 열일곱 계절"
+      ],
+      "author": "Yoon Hana",
+      "artist": "Studio Cheongsae",
+      "type": "Manhwa",
+      "status": "Completed",
+      "year": 2022,
+      "rating": 4.9,
+      "votes": 5435,
+      "views": 3642581,
+      "bookmarks": 130453,
+      "hue": 334,
+      "featured": false,
+      "tags": [
+        "Romance",
+        "Drama",
+        "School Life",
+        "Time Travel",
+        "Emotional"
+      ],
+      "synopsis": "Dohyun promised to find her again in every season, and then forgot why. Seventeen winters later, a woman he has never met hands him a notebook written in his own handwriting with one instruction: read it in order, and do not skip the last page.",
+      "cover": "/covers/seventeen-seasons-of-you.svg",
+      "banner": "/banners/seventeen-seasons-of-you.svg",
+      "updatedAt": "2026-11-30",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "First Snow, Again",
+          "releasedAt": "2026-06-09",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "The Notebook",
+          "releasedAt": "2026-09-07",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Do Not Skip the Last Page",
+          "releasedAt": "2026-06-21",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Spring, Finally",
+          "releasedAt": "2026-07-23",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "First Snow, Again",
+          "releasedAt": "2026-09-16",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "The Notebook",
+          "releasedAt": "2026-08-02",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Do Not Skip the Last Page",
+          "releasedAt": "2026-09-22",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Spring, Finally",
+          "releasedAt": "2026-08-12",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "First Snow, Again",
+          "releasedAt": "2026-09-28",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg"
+          ]
+        },
+        {
+          "number": 10,
+          "title": "The Notebook",
+          "releasedAt": "2026-10-01",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Do Not Skip the Last Page",
+          "releasedAt": "2026-09-15",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Spring, Finally",
+          "releasedAt": "2026-08-14",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 13,
+          "title": "First Snow, Again",
+          "releasedAt": "2026-08-20",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 14,
+          "title": "The Notebook",
+          "releasedAt": "2026-10-13",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Do Not Skip the Last Page",
+          "releasedAt": "2026-10-01",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Spring, Finally",
+          "releasedAt": "2026-09-21",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 17,
+          "title": "First Snow, Again",
+          "releasedAt": "2026-09-13",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 18,
+          "title": "The Notebook",
+          "releasedAt": "2026-09-19",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 19,
+          "title": "Do Not Skip the Last Page",
+          "releasedAt": "2026-10-17",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 20,
+          "title": "Spring, Finally",
+          "releasedAt": "2026-10-31",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 21,
+          "title": "First Snow, Again",
+          "releasedAt": "2026-10-07",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p10.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 22,
+          "title": "The Notebook",
+          "releasedAt": "2026-10-21",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg"
+          ]
+        },
+        {
+          "number": 23,
+          "title": "Do Not Skip the Last Page",
+          "releasedAt": "2026-10-19",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 24,
+          "title": "Spring, Finally",
+          "releasedAt": "2026-11-06",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 25,
+          "title": "First Snow, Again",
+          "releasedAt": "2026-10-31",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 26,
+          "title": "The Notebook",
+          "releasedAt": "2026-11-06",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 27,
+          "title": "Do Not Skip the Last Page",
+          "releasedAt": "2026-11-21",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 28,
+          "title": "Spring, Finally",
+          "releasedAt": "2026-11-22",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 29,
+          "title": "First Snow, Again",
+          "releasedAt": "2026-11-26",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 30,
+          "title": "The Notebook",
+          "releasedAt": "2026-11-30",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "the-last-train-to-yeongdeungpo",
+      "title": "The Last Train to Yeongdeungpo",
+      "altTitles": [
+        "영등포행 막차"
+      ],
+      "author": "Park Mujin",
+      "artist": "LOOP",
+      "type": "Manhwa",
+      "status": "Hiatus",
+      "year": 2024,
+      "rating": 4.2,
+      "votes": 22402,
+      "views": 2081015,
+      "bookmarks": 95328,
+      "hue": 206,
+      "featured": false,
+      "tags": [
+        "Thriller",
+        "Horror",
+        "Time Loop",
+        "City",
+        "Survival"
+      ],
+      "synopsis": "The 23:40 train to Yeongdeungpo has no return schedule and no station announcements. Nine passengers get on. The conductor counts ten. Every time the doors close, one of the nine forgets their own name — and the tenth remembers all of them.",
+      "cover": "/covers/the-last-train-to-yeongdeungpo.svg",
+      "banner": "/banners/the-last-train-to-yeongdeungpo.svg",
+      "updatedAt": "2026-11-30",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "23:40",
+          "releasedAt": "2026-10-16",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "No Announcements",
+          "releasedAt": "2026-09-21",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Nine of Nine",
+          "releasedAt": "2026-09-13",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Byeongjeom, Unexpected",
+          "releasedAt": "2026-10-25",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "23:40",
+          "releasedAt": "2026-10-28",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "No Announcements",
+          "releasedAt": "2026-10-21",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Nine of Nine",
+          "releasedAt": "2026-11-03",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Byeongjeom, Unexpected",
+          "releasedAt": "2026-10-29",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "23:40",
+          "releasedAt": "2026-10-19",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 10,
+          "title": "No Announcements",
+          "releasedAt": "2026-10-25",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg"
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Nine of Nine",
+          "releasedAt": "2026-11-05",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Byeongjeom, Unexpected",
+          "releasedAt": "2026-11-18",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 13,
+          "title": "23:40",
+          "releasedAt": "2026-11-15",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 14,
+          "title": "No Announcements",
+          "releasedAt": "2026-11-20",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Nine of Nine",
+          "releasedAt": "2026-11-24",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Byeongjeom, Unexpected",
+          "releasedAt": "2026-11-30",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "barbarian-chef-of-the-court",
+      "title": "Barbarian Chef of the Court",
+      "altTitles": [
+        "궁중의 야만인 요리사"
+      ],
+      "author": "Han Yujin",
+      "artist": "Miga",
+      "type": "Manhwa",
+      "status": "Ongoing",
+      "year": 2023,
+      "rating": 4.5,
+      "votes": 18389,
+      "views": 4170926,
+      "bookmarks": 60168,
+      "hue": 30,
+      "featured": false,
+      "tags": [
+        "Cooking",
+        "Historical",
+        "Comedy",
+        "Politics",
+        "Male Lead"
+      ],
+      "synopsis": "Brought to the capital as a hostage, from the steppe as a cook, and retained by the Empress because he is the only person in the palace honest about the food. In a court where poison is a love language, the man who tastes everything first is the most valuable servant alive.",
+      "cover": "/covers/barbarian-chef-of-the-court.svg",
+      "banner": "/banners/barbarian-chef-of-the-court.svg",
+      "updatedAt": "2026-11-30",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Hostage, Then Cook",
+          "releasedAt": "2026-07-15",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "The Empress's Table",
+          "releasedAt": "2026-08-12",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Taste First",
+          "releasedAt": "2026-09-07",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "A Recipe Disguised as Treason",
+          "releasedAt": "2026-09-11",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p02.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Hostage, Then Cook",
+          "releasedAt": "2026-10-04",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "The Empress's Table",
+          "releasedAt": "2026-08-14",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Taste First",
+          "releasedAt": "2026-09-23",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "A Recipe Disguised as Treason",
+          "releasedAt": "2026-10-13",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Hostage, Then Cook",
+          "releasedAt": "2026-10-16",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 10,
+          "title": "The Empress's Table",
+          "releasedAt": "2026-09-07",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Taste First",
+          "releasedAt": "2026-10-09",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 12,
+          "title": "A Recipe Disguised as Treason",
+          "releasedAt": "2026-10-13",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg"
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Hostage, Then Cook",
+          "releasedAt": "2026-10-06",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 14,
+          "title": "The Empress's Table",
+          "releasedAt": "2026-10-11",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Taste First",
+          "releasedAt": "2026-11-03",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 16,
+          "title": "A Recipe Disguised as Treason",
+          "releasedAt": "2026-10-21",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 17,
+          "title": "Hostage, Then Cook",
+          "releasedAt": "2026-11-02",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 18,
+          "title": "The Empress's Table",
+          "releasedAt": "2026-10-25",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 19,
+          "title": "Taste First",
+          "releasedAt": "2026-11-05",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg"
+          ]
+        },
+        {
+          "number": 20,
+          "title": "A Recipe Disguised as Treason",
+          "releasedAt": "2026-11-06",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 21,
+          "title": "Hostage, Then Cook",
+          "releasedAt": "2026-11-18",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 22,
+          "title": "The Empress's Table",
+          "releasedAt": "2026-11-22",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 23,
+          "title": "Taste First",
+          "releasedAt": "2026-11-26",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg"
+          ]
+        },
+        {
+          "number": 24,
+          "title": "A Recipe Disguised as Treason",
+          "releasedAt": "2026-11-30",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "quantum-sword-saint",
+      "title": "Quantum Sword Saint",
+      "altTitles": [
+        "양자 검성"
+      ],
+      "author": "Choi Inha",
+      "artist": "NEXUS-9",
+      "type": "Manhwa",
+      "status": "Ongoing",
+      "year": 2026,
+      "rating": 4.6,
+      "votes": 995,
+      "views": 943239,
+      "bookmarks": 69852,
+      "hue": 252,
+      "featured": false,
+      "tags": [
+        "Sci-Fi",
+        "Action",
+        "Murim",
+        "Virtual Reality",
+        "Progression"
+      ],
+      "synopsis": "The simulation has been run four million times. In three million nine hundred thousand of them, the Sword Saint kills the sky. Kang Ryeo is the four-millionth attempt and the only one the simulation has ever asked to stop trying.",
+      "cover": "/covers/quantum-sword-saint.svg",
+      "banner": "/banners/quantum-sword-saint.svg",
+      "updatedAt": "2026-11-30",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Attempt 4,000,000",
+          "releasedAt": "2026-08-27",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "The Simulation Asks",
+          "releasedAt": "2026-09-01",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Sword Data",
+          "releasedAt": "2026-10-10",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Stopping Is a Technique",
+          "releasedAt": "2026-08-26",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Attempt 4,000,000",
+          "releasedAt": "2026-09-01",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "The Simulation Asks",
+          "releasedAt": "2026-10-05",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p08.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Sword Data",
+          "releasedAt": "2026-10-22",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Stopping Is a Technique",
+          "releasedAt": "2026-10-01",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p07.svg",
+            "/strip/p02.svg"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Attempt 4,000,000",
+          "releasedAt": "2026-10-17",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 10,
+          "title": "The Simulation Asks",
+          "releasedAt": "2026-10-21",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Sword Data",
+          "releasedAt": "2026-10-16",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Stopping Is a Technique",
+          "releasedAt": "2026-10-13",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Attempt 4,000,000",
+          "releasedAt": "2026-10-26",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 14,
+          "title": "The Simulation Asks",
+          "releasedAt": "2026-10-25",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Sword Data",
+          "releasedAt": "2026-11-10",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg"
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Stopping Is a Technique",
+          "releasedAt": "2026-11-18",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 17,
+          "title": "Attempt 4,000,000",
+          "releasedAt": "2026-11-21",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p05.svg"
+          ]
+        },
+        {
+          "number": 18,
+          "title": "The Simulation Asks",
+          "releasedAt": "2026-11-20",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 19,
+          "title": "Sword Data",
+          "releasedAt": "2026-11-24",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 20,
+          "title": "Stopping Is a Technique",
+          "releasedAt": "2026-11-30",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p03.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "a-little-tea-shop-at-the-end-of-the-world",
+      "title": "A Little Tea Shop at the End of the World",
+      "altTitles": [
+        "세상 끝의 작은 찻집"
+      ],
+      "author": "Eun Sora",
+      "artist": "Eun Sora",
+      "type": "Manhwa",
+      "status": "Ongoing",
+      "year": 2025,
+      "rating": 4.8,
+      "votes": 815,
+      "views": 1120274,
+      "bookmarks": 20511,
+      "hue": 160,
+      "featured": false,
+      "tags": [
+        "Slice of Life",
+        "Fantasy",
+        "Healing",
+        "Anthology",
+        "Supernatural"
+      ],
+      "synopsis": "The world ended on a Tuesday. The tea shop opened the next morning, as usual. One cup per customer, no charge, and a rule posted above the counter: leave the war outside, and take the receipt with you when you go.",
+      "cover": "/covers/a-little-tea-shop-at-the-end-of-the-world.svg",
+      "banner": "/banners/a-little-tea-shop-at-the-end-of-the-world.svg",
+      "updatedAt": "2026-11-30",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "It Ended on a Tuesday",
+          "releasedAt": "2026-09-21",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "One Cup, No Charge",
+          "releasedAt": "2026-10-09",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "The Receipt Rule",
+          "releasedAt": "2026-10-13",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p12.svg",
+            "/strip/p04.svg",
+            "/strip/p10.svg",
+            "/strip/p03.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "The Deer Who Asked for Oolong",
+          "releasedAt": "2026-10-17",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p02.svg",
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "It Ended on a Tuesday",
+          "releasedAt": "2026-10-31",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p06.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "One Cup, No Charge",
+          "releasedAt": "2026-10-25",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p01.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p04.svg",
+            "/strip/p08.svg",
+            "/strip/p02.svg",
+            "/strip/p07.svg"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "The Receipt Rule",
+          "releasedAt": "2026-10-21",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p06.svg",
+            "/strip/p09.svg"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "The Deer Who Asked for Oolong",
+          "releasedAt": "2026-11-02",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p04.svg"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "It Ended on a Tuesday",
+          "releasedAt": "2026-11-06",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p03.svg",
+            "/strip/p09.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p12.svg"
+          ]
+        },
+        {
+          "number": 10,
+          "title": "One Cup, No Charge",
+          "releasedAt": "2026-11-05",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p12.svg",
+            "/strip/p03.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 11,
+          "title": "The Receipt Rule",
+          "releasedAt": "2026-11-18",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p10.svg",
+            "/strip/p05.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p06.svg",
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 12,
+          "title": "The Deer Who Asked for Oolong",
+          "releasedAt": "2026-11-12",
+          "scanlator": "Lotus Team",
+          "pages": [
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p06.svg",
+            "/strip/p10.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p01.svg",
+            "/strip/p07.svg",
+            "/strip/p11.svg"
+          ]
+        },
+        {
+          "number": 13,
+          "title": "It Ended on a Tuesday",
+          "releasedAt": "2026-11-20",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p04.svg",
+            "/strip/p09.svg",
+            "/strip/p01.svg",
+            "/strip/p05.svg",
+            "/strip/p11.svg",
+            "/strip/p03.svg"
+          ]
+        },
+        {
+          "number": 14,
+          "title": "One Cup, No Charge",
+          "releasedAt": "2026-11-24",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p07.svg",
+            "/strip/p12.svg",
+            "/strip/p03.svg",
+            "/strip/p10.svg"
+          ]
+        },
+        {
+          "number": 15,
+          "title": "The Receipt Rule",
+          "releasedAt": "2026-11-30",
+          "scanlator": "Paimon Scan",
+          "pages": [
+            "/strip/p11.svg",
+            "/strip/p05.svg",
+            "/strip/p09.svg",
+            "/strip/p02.svg",
+            "/strip/p08.svg",
+            "/strip/p11.svg"
+          ]
+        }
+      ]
+    }
+  ]
+}
