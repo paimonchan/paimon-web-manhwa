@@ -89,7 +89,7 @@ export function SiteHeader({ docs }: { docs: SearchDoc[] }) {
         <div className="mx-auto flex h-14 w-full max-w-[1400px] items-center gap-3 px-4 sm:px-6">
           <Link
             href="/"
-            className="flex shrink-0 items-center gap-2 text-ink"
+            className="hit flex shrink-0 items-center gap-2 text-ink"
             aria-label="Paimon Web Manhwa home"
           >
             <span
