@@ -4,6 +4,7 @@ import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { useLibrary } from "@/lib/library";
 import { Button, ProgressBar, SectionHeading } from "@/components/ui/primitives";
+import { Reveal } from "@/components/ui/reveal";
 import { IconArrowRight, IconPlay } from "@/components/ui/icons";
 import type { SeriesSummary } from "@/lib/types";
 
@@ -36,9 +37,9 @@ export function ContinueReading({
   if (!ready || !rows.length) return null;
 
   return (
-    <section className={cn("mt-12", className)}>
+    <Reveal as="section" className={cn("mt-12", className)}>
       {title && <SectionHeading title={title} hint="Synced to this browser's reading progress" />}
-      <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+      <ul className="stagger grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
       {rows.map(({ series, progress: p }) => (
         <li key={series.slug} className="card group relative flex gap-3 p-3">
           <Link
@@ -88,7 +89,7 @@ export function ContinueReading({
         </li>
       ))}
       </ul>
-    </section>
+    </Reveal>
   );
 }
 

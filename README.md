@@ -104,26 +104,38 @@ Dark is the default (`:root`) and light is opt-in (`.light` on `<html>`) — a r
 night, so the "default theme" decision is the product decision. Tokens live in
 `app/globals.css`; components never hard-code a colour.
 
+The layout language is **Modern Dark**: a near-black canvas with two ambient light pools baked into
+`body`, hairline `rgba` borders (a solid grey line on a near-black page reads as an unfinished
+wireframe — there are zero of them in the shipped UI), layered elevation with a top-edge sheen, and
+one radius scale with nested corners (inner radius = outer − padding).
+
 | Token | Dark | Light | Used for |
 |---|---|---|---|
-| `--canvas` | `#0a0a0e` | `#ffffff` | page background |
-| `--surface` | `#121218` | `#f6f6f8` | cards, inputs |
-| `--elevated` | `#1a1a22` | `#ffffff` | hover, chips, popovers |
-| `--line` / `--line-strong` | `#26262f` / `#3a3a47` | `#e4e4ea` / `#d0d0da` | borders |
-| `--ink` / `--muted` / `--subtle` | `#f5f5f7` / `#a8a8b8` / `#7e7e92` | `#101014` / `#5c5c6b` / `#6d6d80` | text tiers |
+| `--canvas` | `#08080d` | `#ffffff` | page background |
+| `--surface` | `#101017` | `#f7f7fa` | cards, inputs |
+| `--elevated` | `#17171f` | `#ffffff` | hover, chips, popovers |
+| `--line` / `--line-strong` | `rgb(255 255 255 / .07)` / `.14` | `rgb(16 16 24 / .10)` / `.18` | hairline borders |
+| `--ink` / `--muted` / `--subtle` | `#f6f6f8` / `#aeaec0` / `#8b8b9e` | `#101014` / `#55556a` / `#6b6b80` | text tiers |
 | `--accent` | `#8b5cf6` | `#6d28d9` | interactive fill |
+| `--r-1 … --r-4` | `10 / 14 / 18 / 26px` | same | radius scale (cards use `--r-3`) |
+| `--shadow-1 … 3` + `--sheen` | layered | lighter | elevation |
 | `--reader-bg` | `#05050a` | `#d9d9e0` | reader canvas |
+
+Motion is CSS-only (no motion library): `--dur-1/2/3` = 140/220/340 ms, easing
+`cubic-bezier(.16,1,.3,1)`. Entrances run through `<Reveal>` (IntersectionObserver, once), which
+cascades direct children with a 40 ms stagger; `prefers-reduced-motion` disables all of it and
+`@media (scripting: none)` restores content if scripting is off, so nothing can stay invisible.
 
 Contrast was measured, not eyeballed — every text pair clears WCAG AA (4.5:1):
 
 | Pair | Dark | Light |
 |---|---|---|
-| ink / canvas | 18.2 | 19.0 |
-| muted / canvas | 8.4 | 6.6 |
-| subtle / canvas | 5.0 | 5.1 |
+| ink / canvas | 18.5 | 19.0 |
+| muted / canvas | 9.2 | 7.3 |
+| subtle / canvas | 6.0 | 5.2 |
 | accent-ink / accent (buttons) | 4.6 | 7.1 |
-| ok / canvas | 10.3 | 5.5 |
-| warn / canvas | 11.8 | 5.0 |
+| ok / canvas | 10.4 | 5.5 |
+| warn / canvas | 12.0 | 5.0 |
 
 `#000000` is deliberately avoided (OLED smear) and the reader keeps page imagery on a near-black
 canvas with its own chrome ink so nothing depends on the page colour underneath.

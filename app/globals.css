@@ -4,29 +4,66 @@
    Paimon Web Manhwa — design tokens
    Dark is the default; light is an opt-in exception (class="light" on <html>).
    Every colour is a semantic token, so no component hard-codes a hex value.
-   Contrast pairs were measured against WCAG 2.1 (body ≥ 4.5:1, UI ≥ 3:1).
+   Contrast pairs are measured against WCAG 2.1 (body ≥ 4.5:1, UI ≥ 3:1) after
+   every palette change — see the table in README.md.
+
+   Layout language: "Modern Dark" — a deep near-black canvas with ambient
+   accent light, hairline rgba borders (never solid grey — a solid grey line on
+   a near-black page reads as an unfinished wireframe), layered elevation with a
+   top-edge sheen, and one radius scale with nested corners.
 --------------------------------------------------------------------------- */
 
 :root {
   color-scheme: dark;
 
-  --canvas: #0a0a0e;
-  --surface: #121218;
-  --elevated: #1a1a22;
-  --line: #26262f;
-  --line-strong: #3a3a47;
-  --ink: #f5f5f7;
-  --muted: #a8a8b8;
-  --subtle: #7e7e92;
+  /* surfaces */
+  --canvas: #08080d;
+  --surface: #101017;
+  --elevated: #17171f;
+  --surface-hover: #1c1c26;
+
+  /* hairlines — alpha, so they sit on any surface without a hard edge */
+  --line: rgb(255 255 255 / 0.07);
+  --line-strong: rgb(255 255 255 / 0.14);
+  --scroll-thumb: rgb(255 255 255 / 0.16);
+
+  /* ink tiers */
+  --ink: #f6f6f8;
+  --muted: #aeaec0;
+  --subtle: #8b8b9e;
+
+  /* accent */
   --accent: #8b5cf6;
   --accent-hover: #a78bfa;
   --accent-ink: #0b0b11;
   --accent-soft: color-mix(in oklab, var(--accent) 16%, transparent);
+  --accent-glow: color-mix(in oklab, var(--accent) 26%, transparent);
+
+  /* status */
   --ok: #34d399;
   --warn: #fbbf24;
   --danger: #fb7185;
   --ring: #a78bfa;
+
+  /* ambient light — two very low-alpha tinted pools behind the canvas */
+  --ambient-1: color-mix(in oklab, var(--accent) 9%, transparent);
+  --ambient-2: rgb(56 130 246 / 0.06);
+
+  /* elevation */
+  --shadow-1: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-2: 0 8px 24px -12px rgb(0 0 0 / 0.6);
+  --shadow-3: 0 24px 60px -28px rgb(0 0 0 / 0.8);
   --shadow-pop: 0 18px 40px -18px rgb(0 0 0 / 0.75);
+  --sheen: inset 0 1px 0 rgb(255 255 255 / 0.06);
+
+  /* radius scale — inner radius = outer − padding (nested corners) */
+  --r-1: 10px;
+  --r-2: 14px;
+  --r-3: 18px;
+  --r-4: 26px;
+  --r-pill: 999px;
+  --radius-card: var(--r-3);
+
   --reader-bg: #05050a;
 }
 
@@ -34,22 +71,38 @@
   color-scheme: light;
 
   --canvas: #ffffff;
-  --surface: #f6f6f8;
+  --surface: #f7f7fa;
   --elevated: #ffffff;
-  --line: #e4e4ea;
-  --line-strong: #d0d0da;
+  --surface-hover: #f0f0f5;
+
+  --line: rgb(16 16 24 / 0.1);
+  --line-strong: rgb(16 16 24 / 0.18);
+  --scroll-thumb: rgb(16 16 24 / 0.22);
+
   --ink: #101014;
-  --muted: #5c5c6b;
-  --subtle: #6d6d80;
+  --muted: #55556a;
+  --subtle: #6b6b80;
+
   --accent: #6d28d9;
   --accent-hover: #5b21b6;
   --accent-ink: #ffffff;
   --accent-soft: color-mix(in oklab, var(--accent) 10%, transparent);
+  --accent-glow: color-mix(in oklab, var(--accent) 18%, transparent);
+
   --ok: #047857;
   --warn: #b45309;
   --danger: #be123c;
   --ring: #6d28d9;
+
+  --ambient-1: color-mix(in oklab, var(--accent) 5%, transparent);
+  --ambient-2: rgb(56 130 246 / 0.04);
+
+  --shadow-1: 0 1px 2px rgb(16 16 32 / 0.06);
+  --shadow-2: 0 10px 28px -14px rgb(16 16 32 / 0.18);
+  --shadow-3: 0 24px 60px -30px rgb(16 16 32 / 0.24);
   --shadow-pop: 0 18px 40px -22px rgb(15 15 25 / 0.28);
+  --sheen: inset 0 1px 0 rgb(255 255 255 / 0.9);
+
   --reader-bg: #d9d9e0;
 }
 
@@ -57,6 +110,7 @@
   --color-canvas: var(--canvas);
   --color-surface: var(--surface);
   --color-elevated: var(--elevated);
+  --color-surface-hover: var(--surface-hover);
   --color-line: var(--line);
   --color-line-strong: var(--line-strong);
   --color-ink: var(--ink);
@@ -66,6 +120,7 @@
   --color-accent-hover: var(--accent-hover);
   --color-accent-ink: var(--accent-ink);
   --color-accent-soft: var(--accent-soft);
+  --color-accent-glow: var(--accent-glow);
   --color-ok: var(--ok);
   --color-warn: var(--warn);
   --color-danger: var(--danger);
@@ -76,9 +131,22 @@
   --font-display: var(--font-display), var(--font-inter), ui-sans-serif, system-ui,
     sans-serif;
 
-  --radius-card: 16px;
+  --radius-1: var(--r-1);
+  --radius-2: var(--r-2);
+  --radius-3: var(--r-3);
+  --radius-4: var(--r-4);
+  --radius-card: var(--r-3);
+
+  --shadow-1: var(--shadow-1);
+  --shadow-2: var(--shadow-2);
+  --shadow-3: var(--shadow-3);
   --shadow-pop: var(--shadow-pop);
+
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
+  --dur-1: 140ms;
+  --dur-2: 220ms;
+  --dur-3: 340ms;
 }
 
 @layer base {
@@ -89,6 +157,13 @@
 
   body {
     background-color: var(--canvas);
+    /* Ambient light: two tinted pools, fixed so they read as environment
+       rather than as content that scrolls past. */
+    background-image:
+      radial-gradient(58rem 32rem at 12% -8%, var(--ambient-1), transparent 68%),
+      radial-gradient(48rem 30rem at 92% 4%, var(--ambient-2), transparent 70%);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
     color: var(--ink);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
@@ -104,7 +179,7 @@
   :focus-visible {
     outline: 2px solid var(--ring);
     outline-offset: 2px;
-    border-radius: 4px;
+    border-radius: 6px;
   }
 
   h1,
@@ -112,8 +187,21 @@
   h3,
   h4 {
     font-family: var(--font-display);
-    letter-spacing: -0.02em;
+    letter-spacing: -0.021em;
     text-wrap: balance;
+  }
+
+  /* Display scale — page titles read as titles at every width. */
+  h1 {
+    font-size: clamp(1.6rem, 1.25rem + 1.5vw, 2.5rem);
+    line-height: 1.08;
+    font-weight: 700;
+  }
+
+  h2 {
+    font-size: clamp(1.05rem, 0.98rem + 0.4vw, 1.35rem);
+    line-height: 1.2;
+    font-weight: 650;
   }
 
   input,
@@ -128,22 +216,24 @@
      the first thing that reads as “unfinished”. */
   * {
     scrollbar-width: thin;
-    scrollbar-color: var(--line-strong) transparent;
+    scrollbar-color: var(--scroll-thumb) transparent;
   }
   ::-webkit-scrollbar {
     width: 10px;
     height: 10px;
   }
   ::-webkit-scrollbar-track {
-    background: var(--canvas);
+    background: transparent;
   }
   ::-webkit-scrollbar-thumb {
-    background-color: var(--line-strong);
-    border: 2px solid var(--canvas);
+    background-color: var(--scroll-thumb);
+    border: 3px solid transparent;
+    background-clip: content-box;
     border-radius: 999px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background-color: var(--muted);
+    background-color: var(--line-strong);
+    background-clip: content-box;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -169,13 +259,13 @@
 
 @utility scrollbar-slim {
   scrollbar-width: thin;
-  scrollbar-color: var(--line-strong) transparent;
+  scrollbar-color: var(--scroll-thumb) transparent;
   &::-webkit-scrollbar {
     width: 8px;
     height: 8px;
   }
   &::-webkit-scrollbar-thumb {
-    background-color: var(--line-strong);
+    background-color: var(--scroll-thumb);
     border-radius: 999px;
   }
   &::-webkit-scrollbar-track {
@@ -195,25 +285,144 @@
   mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
 }
 
+/* Right-edge fade for horizontal rails: signals "there is more" without
+   printing a scrollbar. */
+@utility fade-mask-r {
+  mask-image: linear-gradient(to right, #000 88%, transparent 100%);
+}
+
 /* --- surfaces & cards ---------------------------------------------------- */
 
 @utility card {
   background-color: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius-card);
+  box-shadow: var(--shadow-1), var(--sheen);
+}
+
+/* Art card: the surface follows the artwork, so the frame stays a hairline and
+   the depth comes from the image + a top-edge sheen rather than a grey box. */
+@utility art-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background-color: var(--surface);
+  box-shadow: var(--shadow-2), var(--sheen);
+  transition: transform var(--dur-2) var(--ease-out-expo),
+    box-shadow var(--dur-2) var(--ease-out-expo),
+    border-color var(--dur-2) var(--ease-out-expo);
+  &:hover {
+    transform: translateY(-3px);
+    border-color: var(--line-strong);
+    box-shadow: var(--shadow-3), var(--sheen);
+  }
+}
+
+@utility panel {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-4);
+  box-shadow: var(--shadow-2), var(--sheen);
 }
 
 @utility glass {
-  background-color: color-mix(in srgb, var(--canvas) 78%, transparent);
-  backdrop-filter: blur(14px) saturate(140%);
-  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  background-color: color-mix(in srgb, var(--canvas) 72%, transparent);
+  backdrop-filter: blur(20px) saturate(170%);
+  -webkit-backdrop-filter: blur(20px) saturate(170%);
 }
 
 @utility press {
-  transition: transform 180ms var(--ease-out-expo), background-color 180ms ease,
-    border-color 180ms ease, color 180ms ease;
+  transition: transform var(--dur-1) var(--ease-out-expo),
+    background-color var(--dur-1) ease, border-color var(--dur-1) ease,
+    color var(--dur-1) ease, box-shadow var(--dur-1) ease;
   &:active {
     transform: scale(0.975);
+  }
+}
+
+/* Minimum comfortable touch target — only enlarged where the pointer is a
+   finger, so dense desktop chrome stays dense. */
+@utility hit {
+  @media (pointer: coarse) {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* --- motion -------------------------------------------------------------- */
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Entrance reveals. Progressive enhancement: if scripting is unavailable the
+   content is simply visible (see the guard below), never invisible. */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+  transition: opacity var(--dur-3) var(--ease-out-expo),
+    transform var(--dur-3) var(--ease-out-expo);
+}
+
+/* Children stagger once an ancestor (or themselves) is in view. */
+.stagger > * {
+  opacity: 0;
+}
+
+:is(.reveal.is-in .stagger, .stagger.is-in) > * {
+  animation: rise-in var(--dur-3) var(--ease-out-expo) both;
+}
+
+:is(.reveal.is-in .stagger, .stagger.is-in) > :nth-child(1) { animation-delay: 0ms; }
+:is(.reveal.is-in .stagger, .stagger.is-in) > :nth-child(2) { animation-delay: 40ms; }
+:is(.reveal.is-in .stagger, .stagger.is-in) > :nth-child(3) { animation-delay: 80ms; }
+:is(.reveal.is-in .stagger, .stagger.is-in) > :nth-child(4) { animation-delay: 120ms; }
+:is(.reveal.is-in .stagger, .stagger.is-in) > :nth-child(5) { animation-delay: 160ms; }
+:is(.reveal.is-in .stagger, .stagger.is-in) > :nth-child(6) { animation-delay: 200ms; }
+:is(.reveal.is-in .stagger, .stagger.is-in) > :nth-child(7) { animation-delay: 240ms; }
+:is(.reveal.is-in .stagger, .stagger.is-in) > :nth-child(8) { animation-delay: 280ms; }
+:is(.reveal.is-in .stagger, .stagger.is-in) > :nth-child(9) { animation-delay: 320ms; }
+:is(.reveal.is-in .stagger, .stagger.is-in) > :nth-child(10) { animation-delay: 360ms; }
+:is(.reveal.is-in .stagger, .stagger.is-in) > :nth-child(n + 11) { animation-delay: 400ms; }
+
+@media (scripting: none) {
+  .reveal,
+  .stagger > * {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal.is-in,
+  .stagger > * {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    animation: none;
   }
 }
 
@@ -277,7 +486,7 @@
 }
 
 .paged-track {
-  transition: transform 260ms var(--ease-out-expo);
+  transition: transform var(--dur-2) var(--ease-out-expo);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -296,6 +505,25 @@
   background-color: rgb(8 8 12 / 0.82);
   backdrop-filter: blur(12px) saturate(140%);
   -webkit-backdrop-filter: blur(12px) saturate(140%);
+}
+
+/* Gradient scrims: let chrome sit on artwork without a hard bar edge. */
+.chrome-scrim-t {
+  background-image: linear-gradient(
+    to bottom,
+    rgb(4 4 8 / 0.88),
+    rgb(4 4 8 / 0.52) 58%,
+    transparent
+  );
+}
+
+.chrome-scrim-b {
+  background-image: linear-gradient(
+    to top,
+    rgb(4 4 8 / 0.92),
+    rgb(4 4 8 / 0.55) 55%,
+    transparent
+  );
 }
 
 .tap-zone {
@@ -323,7 +551,7 @@
 }
 
 .animate-float-in {
-  animation: float-in 260ms var(--ease-out-expo) both;
+  animation: float-in var(--dur-2) var(--ease-out-expo) both;
 }
 
 @keyframes pulse-soft {
@@ -338,4 +566,17 @@
 
 .animate-pulse-soft {
   animation: pulse-soft 1.8s ease-in-out infinite;
+}
+
+@keyframes fade-in-soft {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in-soft var(--dur-2) ease both;
 }

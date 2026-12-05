@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import { IconChevronLeft, IconChevronRight } from "@/components/ui/icons";
 import { IconButton, SectionHeading } from "@/components/ui/primitives";
+import { Reveal } from "@/components/ui/reveal";
 
 /** Horizontally scrolling shelf with keyboard + pointer affordances. */
 export function SeriesRail({
@@ -80,14 +81,14 @@ export function SeriesRail({
           </div>
         </div>
       </div>
-      <div className="relative">
+      <Reveal className="relative">
         <div
           ref={scroller}
           tabIndex={0}
           role="group"
           aria-label={`${title} — scrollable list`}
           className={cn(
-            "scrollbar-none -mx-4 flex snap-x snap-mandatory scroll-pl-4 gap-3 overflow-x-auto px-4 pb-2 sm:-mx-6 sm:scroll-pl-6 sm:px-6",
+            "scrollbar-none stagger -mx-4 flex snap-x snap-mandatory scroll-pl-4 gap-3 overflow-x-auto px-4 pb-2 sm:-mx-6 sm:scroll-pl-6 sm:px-6",
             "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring",
           )}
         >
@@ -101,7 +102,7 @@ export function SeriesRail({
             className="pointer-events-none absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-canvas to-transparent"
           />
         )}
-      </div>
+      </Reveal>
     </section>
   );
 }

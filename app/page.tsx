@@ -4,6 +4,7 @@ import { HeroCarousel } from "@/components/hero-carousel";
 import { SeriesCard } from "@/components/series-card";
 import { SeriesRail } from "@/components/series-rail";
 import { Badge, Button, SectionHeading } from "@/components/ui/primitives";
+import { Reveal } from "@/components/ui/reveal";
 import {
   IconClock,
   IconFlame,
@@ -74,7 +75,7 @@ export default function HomePage() {
         ))}
       </SeriesRail>
 
-      <section aria-labelledby="rated" className="mt-12">
+      <Reveal as="section" aria-labelledby="rated" className="mt-12">
         <SectionHeading
           id="rated"
           title="Highest rated"
@@ -86,14 +87,14 @@ export default function HomePage() {
             </Button>
           }
         />
-        <div className="grid gap-3 lg:grid-cols-2">
+        <div className="stagger grid gap-3 lg:grid-cols-2">
           {topRated.slice(0, 4).map((s) => (
             <SeriesCard key={s.slug} series={s} variant="list" headingLevel={3} />
           ))}
         </div>
-      </section>
+      </Reveal>
 
-      <section aria-labelledby="genres" className="mt-12">
+      <Reveal as="section" aria-labelledby="genres" className="mt-12">
         <SectionHeading
           id="genres"
           title="Browse by genre"
@@ -105,12 +106,12 @@ export default function HomePage() {
             </Button>
           }
         />
-        <ul className="flex flex-wrap gap-2">
+        <ul className="stagger flex flex-wrap gap-2">
           {tags.map((t) => (
             <li key={t.name}>
               <Link
                 href={`/browse?tags=${encodeURIComponent(t.name)}`}
-                className="press inline-flex h-9 items-center gap-2 rounded-full border border-line bg-surface px-3.5 text-[13px] font-medium text-muted hover:border-line-strong hover:text-ink"
+                className="press inline-flex h-9 items-center gap-2 rounded-full border border-line bg-surface px-3.5 text-[13px] font-medium text-muted hover:border-line-strong hover:bg-elevated hover:text-ink md:h-10"
               >
                 {t.name}
                 <span className="text-[11px] text-subtle">{t.count}</span>
@@ -118,16 +119,16 @@ export default function HomePage() {
             </li>
           ))}
         </ul>
-      </section>
+      </Reveal>
 
-      <section aria-labelledby="reader" className="mt-12">
+      <Reveal as="section" aria-labelledby="reader" className="mt-12">
         <SectionHeading
           id="reader"
           title="Built for long-strip reading"
           hint="Everything below ships in the reader at /read/<series>/<chapter>"
           icon={<IconLayers size={19} className="text-accent-hover" />}
         />
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="stagger grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {[
             {
               icon: <IconSparkles size={18} />,
@@ -159,9 +160,9 @@ export default function HomePage() {
             </div>
           ))}
         </div>
-      </section>
+      </Reveal>
 
-      <section className="mt-12">
+      <Reveal as="section" className="mt-12">
         <div className="card flex flex-col items-start gap-3 p-5 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <p className="text-sm font-semibold text-ink">
@@ -188,7 +189,7 @@ export default function HomePage() {
             </Button>
           </div>
         </div>
-      </section>
+      </Reveal>
     </>
   );
 }

@@ -34,14 +34,14 @@ const VARIANTS: Record<ButtonVariant, string> = {
 };
 
 const SIZES: Record<ButtonSize, string> = {
-  sm: "h-8 px-3 text-[13px] gap-1.5 rounded-lg",
-  md: "h-10 px-4 text-sm gap-2 rounded-xl",
-  lg: "h-12 px-5 text-[15px] gap-2 rounded-xl",
-  icon: "h-10 w-10 rounded-xl justify-center",
+  sm: "h-9 px-3 text-[13px] gap-1.5 rounded-1",
+  md: "h-10 px-4 text-sm gap-2 rounded-2",
+  lg: "h-12 px-5 text-[15px] gap-2 rounded-2",
+  icon: "h-10 w-10 rounded-2 justify-center",
 };
 
 const BASE =
-  "press inline-flex items-center justify-center whitespace-nowrap select-none disabled:opacity-45 disabled:pointer-events-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring";
+  "press hit inline-flex items-center justify-center whitespace-nowrap select-none disabled:opacity-45 disabled:pointer-events-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring";
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: ButtonVariant;

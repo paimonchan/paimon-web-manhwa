@@ -112,7 +112,7 @@ export function SiteHeader({ docs }: { docs: SearchDoc[] }) {
                   href={href}
                   aria-current={active ? "page" : undefined}
                   className={cn(
-                    "press flex h-9 items-center gap-2 rounded-lg px-3 text-sm font-medium",
+                    "press hit flex h-10 items-center gap-2 rounded-2 px-3 text-sm font-medium",
                     active ? "bg-elevated text-ink" : "text-muted hover:text-ink",
                   )}
                 >
@@ -126,7 +126,7 @@ export function SiteHeader({ docs }: { docs: SearchDoc[] }) {
           <button
             type="button"
             onClick={() => setPaletteOpen(true)}
-            className="press ml-auto hidden h-9 min-w-0 flex-1 items-center gap-2 rounded-xl border border-line bg-surface px-3 text-left text-sm text-muted hover:border-line-strong md:flex md:max-w-md"
+            className="press ml-auto hidden h-10 min-w-0 flex-1 items-center gap-2 rounded-2 border border-line bg-surface px-3 text-left text-sm text-muted hover:border-line-strong md:flex md:max-w-md"
             aria-label="Search manhwa (opens command palette)"
           >
             <IconSearch size={16} />

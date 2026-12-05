@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { cn, compactNumber, relativeDate } from "@/lib/utils";
 import { useLibrary } from "@/lib/library";
-import { useToast, Badge, ProgressBar } from "@/components/ui/primitives";
+import { useToast, Badge } from "@/components/ui/primitives";
 import { IconBookmark, IconCheck, IconEye, IconStar } from "@/components/ui/icons";
 import type { SeriesSummary } from "@/lib/types";
 
@@ -152,20 +152,17 @@ export function SeriesCard({
     <article className={cn("group relative", className)}>
       <Link
         href={`/series/${series.slug}`}
-        className="block rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+        className="block rounded-[var(--r-3)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
       >
-        <div
-          className="relative overflow-hidden rounded-xl border border-line bg-surface"
-          style={{ aspectRatio: "2 / 3" }}
-        >
+        <div className="art-card" style={{ aspectRatio: "2 / 3" }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={series.cover}
             alt={`${series.title} cover`}
             loading="lazy"
-            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.045]"
+            className="h-full w-full object-cover transition-transform duration-[520ms] ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-[1.05]"
           />
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/45 to-transparent px-3 pt-8 pb-2.5">
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/45 to-transparent px-3 pt-8 pb-3">
             <div className="flex items-center justify-between gap-2 text-white">
               <span className="truncate text-[12px] font-semibold">
                 Ch. {series.latestChapter}
@@ -176,6 +173,19 @@ export function SeriesCard({
               </span>
             </div>
             <p className="mt-0.5 text-[11px] text-white/65">{relativeDate(series.updatedAt)}</p>
+            {progress && (
+              <div className="mt-1.5 flex items-center gap-2">
+                <span className="h-1 flex-1 overflow-hidden rounded-full bg-white/20">
+                  <span
+                    className="block h-full rounded-full bg-accent"
+                    style={{ width: `${Math.max(4, progress.percent)}%` }}
+                  />
+                </span>
+                <span className="text-[10px] font-semibold tabular-nums text-white/80">
+                  {progress.percent}%
+                </span>
+              </div>
+            )}
           </div>
           <span className="absolute left-2 top-2">
             <Badge
@@ -185,16 +195,11 @@ export function SeriesCard({
               {series.status}
             </Badge>
           </span>
-          {progress && (
-            <div className="absolute inset-x-0 bottom-0">
-              <ProgressBar value={progress.percent} className="h-1 rounded-none" />
-            </div>
-          )}
         </div>
-        <Heading className="mt-2.5 line-clamp-2 text-[13.5px] font-semibold leading-snug text-ink">
+        <Heading className="mt-2.5 line-clamp-2 text-[13.5px] font-semibold leading-snug text-ink transition-colors duration-200 group-hover:text-accent-hover">
           {series.title}
         </Heading>
-        <p className="mt-1 line-clamp-1 text-[11.5px] text-muted">
+        <p className="mt-1 line-clamp-1 text-[11.5px] text-subtle">
           {series.tags.slice(0, 3).join(" · ")}
         </p>
       </Link>
