@@ -1,7 +1,8 @@
 # Paimon Web Manhwa
 
-A dark-first manhwa reader for the web. Long-strip webtoon scrolling by default, four more
-reading modes, per-chapter resume, a local library, and a reader that stays out of the way.
+**Live:** https://paimon-web-manhwa.vercel.app — dark-first manhwa reader. Long-strip webtoon
+scrolling by default, four more reading modes, per-chapter resume, a local library, and a reader
+that stays out of the way.
 
 The repo ships **zero copyrighted material**: every cover and strip page is a generated SVG
 placeholder, and the reader simply loads whatever image URLs the manifest points at. Swap the
