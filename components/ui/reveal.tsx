@@ -3,12 +3,20 @@
 import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 
+/** How long to wait for the observer's first report before showing anyway. */
+const FAILSAFE_MS = 900;
+
 /**
  * Reveals its children the first time they scroll into view.
  *
- * Progressive enhancement, not a gate: the `.reveal` rule leaves content hidden
- * only while scripting is available to unhide it (`@media (scripting: none)`
- * restores it, and `prefers-reduced-motion` skips the animation entirely).
+ * Entrance animation is a progressive enhancement, never a gate on content:
+ *  - no `IntersectionObserver` → content shows immediately;
+ *  - an observer that never reports (background tab, prerender, a throttling
+ *    engine) → a failsafe timer shows the content instead of leaving a blank
+ *    page behind an `opacity: 0`;
+ *  - no scripting at all → `@media (scripting: none)` in globals.css restores it;
+ *  - `prefers-reduced-motion` → the animation is skipped entirely.
+ *
  * Passing `stagger` cascades the entrance across direct children, so a grid can
  * be its own reveal element: <Reveal stagger className="grid …">{cards}</Reveal>
  */
@@ -32,12 +40,16 @@ export function Reveal({
   useEffect(() => {
     const el = ref.current;
     if (!el || seen) return;
+
     if (typeof IntersectionObserver === "undefined") {
       setSeen(true);
       return;
     }
+
+    let reported = false;
     const io = new IntersectionObserver(
       (entries) => {
+        reported = true;
         if (entries.some((e) => e.isIntersecting)) {
           setSeen(true);
           io.disconnect();
@@ -46,7 +58,17 @@ export function Reveal({
       { rootMargin: "0px 0px -6% 0px", threshold },
     );
     io.observe(el);
-    return () => io.disconnect();
+
+    // Any report — intersecting or not — proves the observer is alive, so the
+    // failsafe only ever fires when the platform gave us nothing at all.
+    const failsafe = window.setTimeout(() => {
+      if (!reported) setSeen(true);
+    }, FAILSAFE_MS);
+
+    return () => {
+      io.disconnect();
+      window.clearTimeout(failsafe);
+    };
   }, [seen, threshold]);
 
   return (
